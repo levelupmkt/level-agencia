@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1999 1106">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+        opacity: .66;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="519.23" y1="438.85" x2="2968.32" y2="438.85" gradientTransform="translate(0 134.58) scale(1 .95)" gradientUnits="userSpaceOnUse">
+      <stop offset=".27" stop-color="#031130"/>
+      <stop offset=".36" stop-color="#191534"/>
+      <stop offset=".54" stop-color="#54223f"/>
+      <stop offset=".8" stop-color="#b13750"/>
+      <stop offset="1" stop-color="#fe485f"/>
+    </linearGradient>
+  </defs>
+  <g id="Capa_1" data-name="Capa 1">
+    <rect class="cls-1" width="1999" height="1106"/>
+  </g>
+</svg>

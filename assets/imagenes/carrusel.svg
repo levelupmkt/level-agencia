@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3754.51 754.64">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: CocogooseProTrial-Semilight, CocogooseProTrial;
+        font-weight: 300;
+        letter-spacing: -.04em;
+      }
+
+      .cls-1, .cls-2 {
+        font-size: 96.51px;
+      }
+
+      .cls-1, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        fill: #fff;
+      }
+
+      .cls-8 {
+        font-size: 166.61px;
+      }
+
+      .cls-8, .cls-2, .cls-3, .cls-9, .cls-7, .cls-10 {
+        font-family: Poppins-Black, Poppins;
+        font-weight: 800;
+      }
+
+      .cls-2 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-3 {
+        font-size: 240.3px;
+        letter-spacing: -.04em;
+      }
+
+      .cls-11 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-11, .cls-12, .cls-13 {
+        fill: #fe485f;
+      }
+
+      .cls-12 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-4 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-5 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-9 {
+        font-size: 126.36px;
+      }
+
+      .cls-14 {
+        opacity: .12;
+      }
+
+      .cls-7 {
+        font-size: 120.44px;
+        letter-spacing: -.04em;
+      }
+
+      .cls-10 {
+        font-size: 225.37px;
+        letter-spacing: -.04em;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1" data-name="Capa 1">
+    <g>
+      <g class="cls-14">
+        <text class="cls-8" transform="translate(320.15 179.72)"><tspan class="cls-4" x="0" y="0">EDICIÓN </tspan><tspan class="cls-12" x="689.24" y="0">REELS</tspan></text>
+      </g>
+      <g class="cls-14">
+        <text class="cls-3" transform="translate(1413.17 603.97)"><tspan x="0" y="0">FLYERS</tspan></text>
+      </g>
+      <text class="cls-2" transform="translate(460.74 162.7)"><tspan class="cls-6" x="0" y="0">PRODU</tspan><tspan class="cls-13" x="326.58" y="0">CCIÓN</tspan></text>
+      <g class="cls-14">
+        <text class="cls-10" transform="translate(2404.54 229.68)"><tspan class="cls-6" x="0" y="0">DISEÑO </tspan><tspan class="cls-13" x="839.28" y="0">WEB</tspan></text>
+      </g>
+      <text class="cls-9" transform="translate(2956.61 152.77)"><tspan class="cls-5"><tspan x="0" y="0">DISEÑO </tspan></tspan><tspan class="cls-11"><tspan x="0" y="137.33">WEB</tspan></tspan></text>
+      <text class="cls-7" transform="translate(1602.66 568.06)"><tspan x="0" y="0">FLYERS</tspan></text>
+      <text class="cls-1" transform="translate(1500.22 542.72)"><tspan x="0" y="0"> </tspan></text>
+      <g>
+        <rect class="cls-6" x="1205.26" width="278.71" height="156.78"/>
+        <rect class="cls-6" x="1094.05" y="283.09" width="501.14" height="281.89" transform="translate(1768.65 -920.58) rotate(90)"/>
+      </g>
+      <rect class="cls-6" width="379.08" height="674.71"/>
+      <g>
+        <rect class="cls-6" x="3448.94" y="33" width="328.92" height="263.13" transform="translate(3448.83 3777.96) rotate(-90)"/>
+        <rect class="cls-6" x="3448.94" y="379.16" width="328.92" height="263.13" transform="translate(3102.67 4124.12) rotate(-90)"/>
+      </g>
+      <g>
+        <g>
+          <rect class="cls-6" x="2147.32" y="346.4" width="327.84" height="327.84" transform="translate(1800.92 2821.56) rotate(-90)"/>
+          <rect class="cls-6" x="2491.85" y="346.86" width="327.84" height="327.84" transform="translate(2144.99 3166.56) rotate(-90)"/>
+        </g>
+        <g>
+          <rect class="cls-6" x="2147.32" y=".11" width="327.84" height="327.84" transform="translate(2147.22 2475.27) rotate(-90)"/>
+          <rect class="cls-6" x="2491.85" y=".57" width="327.84" height="327.84" transform="translate(2491.28 2820.27) rotate(-90)"/>
+        </g>
+      </g>
+      <rect class="cls-6" x="1502.25" width="628.39" height="353.47"/>
+      <rect class="cls-6" x="2836.39" y="321.24" width="628.39" height="353.47"/>
+      <rect class="cls-6" x="397.19" y="229.83" width="790.57" height="444.88"/>
+    </g>
+  </g>
+</svg>
