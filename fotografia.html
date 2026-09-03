@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fotografía — Levelix</title>
+  <meta name="description" content="Portafolio fotográfico de Levelix: bodas, editorial de moda, retrato de estudio y certámenes. Imagen que construye marca.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#062261">
+
+  <!-- Favicon (marca Levelix) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%23062261'/%3E%3Cpath%20d='M11%208h4v12h7v4H11z'%20fill='%23FE485F'/%3E%3C/svg%3E">
+
+  <!-- Open Graph / compartir en redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fotografía — Levelix">
+  <meta property="og:description" content="Bodas, editorial de moda, retrato de estudio y certámenes. Imagen que construye marca.">
+  <meta property="og:image" content="assets/imagenes/fotografia/hero.jpg">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+
+<style>
+/* ============================================================
+   LEVELIX — Página de Fotografía
+   Reutiliza el design system de index.html (colors_and_type.css)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@font-face { font-family: 'Poppins'; src: url('assets/fuentes/Poppins-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('assets/fuentes/Poppins-ExtraBold.ttf') format('truetype'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('assets/fuentes/Poppins-Black.ttf') format('truetype'); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Gilroy'; src: url('assets/fuentes/Gilroy-Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Gilroy'; src: url('assets/fuentes/Gilroy-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Gilroy'; src: url('assets/fuentes/Gilroy-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Gilroy'; src: url('assets/fuentes/Gilroy-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+
+/* ─── Tokens de marca ─────────────────────────────────────── */
+:root {
+  --navy-950: #020A1A;  --navy-900: #030F33;  --navy-800: #051A52;
+  --navy-700: #062261;  --navy-600: #0A3080;  --navy-500: #1248B3;
+  --navy-400: #2E68D0;  --navy-300: #6496E0;  --navy-200: #A8C2F0;
+  --navy-100: #D6E4FA;  --navy-50:  #EEF4FF;
+
+  --red-950: #4A0010;  --red-900: #7A0020;  --red-800: #B01030;
+  --red-700: #D92040;  --red-600: #FE485F;  --red-500: #FF6275;
+  --red-400: #FF7D8D;  --red-300: #FFA3AE;  --red-200: #FFCDD3;
+  --red-100: #FFE8EB;  --red-50:  #FFF5F6;
+
+  --neutral-950: #0A0B0F; --neutral-900: #131520; --neutral-800: #1E2130;
+  --neutral-700: #2D3148; --neutral-600: #454B68; --neutral-500: #636987;
+  --neutral-400: #8B90A8; --neutral-300: #B5B9CC; --neutral-200: #D8DAE5;
+  --neutral-100: #EDEEF4; --neutral-50:  #F7F8FB; --white: #FFFFFF;
+
+  --success: #22C55E;
+
+  --bg-page: var(--white);       --bg-surface: var(--neutral-50);
+  --bg-dark: var(--navy-900);
+  --fg-primary: var(--navy-900); --fg-secondary: var(--neutral-600);
+  --fg-muted: var(--neutral-400); --fg-accent: var(--red-600);
+  --border-default: var(--neutral-200);
+  --focus-ring: 0 0 0 3px rgba(254, 72, 95, 0.35);
+
+  --font-display: 'Poppins', system-ui, sans-serif;
+  --font-heading: 'Poppins', system-ui, sans-serif;
+  --font-body:    'Gilroy', system-ui, -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;  --text-sm: 0.875rem; --text-base: 1rem;
+  --text-lg: 1.125rem; --text-xl: 1.25rem;  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem; --text-4xl: 2.25rem; --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+
+  --leading-none: 1;      --leading-tight: 1.15;  --leading-snug: 1.3;
+  --leading-normal: 1.5;  --leading-relaxed: 1.625;
+
+  --tracking-tight: -0.02em; --tracking-wide: 0.03em;
+  --tracking-wider: 0.06em;  --tracking-widest: 0.12em;
+
+  --weight-light: 300; --weight-regular: 400; --weight-medium: 500;
+  --weight-semibold: 600; --weight-bold: 700; --weight-extrabold: 800;
+
+  --type-h3: var(--weight-semibold) var(--text-2xl)/var(--leading-snug) var(--font-heading);
+  --type-h5: var(--weight-semibold) var(--text-lg)/var(--leading-normal) var(--font-heading);
+  --type-body: var(--weight-regular) var(--text-base)/var(--leading-normal) var(--font-body);
+  --type-body-lg: var(--weight-regular) var(--text-lg)/var(--leading-relaxed) var(--font-body);
+  --type-overline: var(--weight-bold) var(--text-xs)/var(--leading-tight) var(--font-body);
+
+  --radius-md: 6px; --radius-lg: 8px; --radius-xl: 12px;
+  --radius-2xl: 16px; --radius-3xl: 24px; --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(6,34,97,0.10), 0 1px 2px rgba(6,34,97,0.06);
+  --shadow-lg: 0 10px 24px rgba(6,34,97,0.10), 0 4px 8px rgba(6,34,97,0.06);
+  --shadow-xl: 0 20px 48px rgba(6,34,97,0.12), 0 8px 16px rgba(6,34,97,0.06);
+  --shadow-navy: 0 8px 24px rgba(6,34,97,0.25);
+  --shadow-red:  0 8px 24px rgba(254,72,95,0.30);
+
+  --ease-default: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out:     cubic-bezier(0, 0, 0.2, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-base: 500ms; --duration-fast: 500ms;
+  --transition-base: all var(--duration-base) var(--ease-default);
+  --transition-fast: all var(--duration-fast) var(--ease-out);
+}
+
+/* ─── Base ────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+body {
+  font: var(--type-body); font-family: var(--font-body);
+  color: var(--fg-primary); background: var(--bg-page);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+h1, h2, h3, h4, h5 { color: var(--fg-primary); margin: 0; }
+p { color: var(--fg-secondary); margin: 0; line-height: var(--leading-relaxed); }
+a { color: var(--navy-600); text-decoration: underline; transition: var(--transition-fast); }
+a:hover { color: var(--red-600); }
+img { max-width: 100%; }
+:focus-visible { outline: 2px solid var(--red-600); outline-offset: 2px; }
+.btn:focus-visible { outline-offset: 3px; }
+button, a, .btn, input, select, textarea { touch-action: manipulation; }
+section[id] { scroll-margin-top: 88px; }
+
+.container { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+.section { padding: 96px 0; }
+.section-sm { padding: 64px 0; }
+.overline {
+  display: block; font: var(--type-overline); text-transform: uppercase;
+  letter-spacing: var(--tracking-widest); color: var(--red-600); margin-bottom: 0.75rem;
+}
+.overline-white { color: rgba(255,255,255,0.5); }
+.section-title { font: var(--weight-bold) var(--text-4xl)/var(--leading-tight) var(--font-heading); margin-bottom: 1rem; }
+.section-subtitle { font: var(--type-body-lg); color: var(--fg-secondary); max-width: 560px; line-height: var(--leading-relaxed); }
+
+/* ─── Nav (idéntico a index.html) ─────────────────────────── */
+nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; transition: all 500ms var(--ease-default); padding: 0; }
+nav.scrolled { background: rgba(255,255,255,0.97); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border-default); box-shadow: var(--shadow-sm); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.nav-logo img { height: 34px; transition: var(--transition-fast); }
+.nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+.nav-links a {
+  position: relative; font-size: var(--text-sm); font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-wide); text-decoration: none;
+  color: rgba(255,255,255,0.85); transition: var(--transition-fast);
+}
+.nav-links a::after {
+  content: ''; position: absolute; left: 0; bottom: -4px; width: 100%; height: 2px;
+  background: #FE475F; transform: scaleX(0); transform-origin: left;
+  transition: transform 0.5s var(--ease-default);
+}
+.nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); }
+nav.scrolled .nav-links a { color: var(--fg-primary); }
+.nav-links a:hover { color: var(--red-600) !important; }
+.nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+.mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 0.5rem; }
+.mobile-toggle span { display: block; width: 22px; height: 2px; background: currentColor; margin: 5px 0; transition: var(--transition-base); border-radius: 2px; }
+nav .mobile-toggle { color: white; }
+nav.scrolled .mobile-toggle { color: var(--navy-700); }
+
+/* Menú móvil desplegable */
+.mobile-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.mobile-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.mobile-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mobile-menu {
+  display: none; background: rgba(255,255,255,0.98); backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);
+  box-shadow: var(--shadow-lg);
+}
+.mobile-menu.open { display: block; }
+.mobile-menu ul { list-style: none; padding: 0.5rem 0 1rem; }
+.mobile-menu a {
+  display: block; padding: 0.85rem 2rem; text-decoration: none;
+  font-size: var(--text-base); font-weight: var(--weight-semibold);
+  color: var(--fg-primary); border-left: 3px solid transparent;
+}
+.mobile-menu a:hover, .mobile-menu a.active { color: var(--red-600); border-left-color: var(--red-600); background: var(--navy-50); }
+.mobile-menu .btn { margin: 0.5rem 2rem 0; }
+
+/* ─── Botones ─────────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-family: var(--font-body); font-weight: var(--weight-semibold);
+  border-radius: 100px; cursor: pointer; border: none;
+  transition: var(--transition-base); white-space: nowrap;
+  text-decoration: none; letter-spacing: 0.01em;
+}
+.btn-sm { font-size: var(--text-sm); padding: 7px 16px; height: 36px; }
+.btn-md { font-size: var(--text-sm); padding: 10px 22px; height: 42px; }
+.btn-lg { font-size: var(--text-base); padding: 14px 32px; height: 52px; }
+.btn-primary { background: var(--navy-700); color: white; }
+.btn-primary:hover { background: var(--navy-600); transform: translateY(-1px); box-shadow: var(--shadow-navy); }
+.btn-accent { background: var(--red-600); color: white; }
+.btn-accent:hover { background: var(--red-700); transform: translateY(-1px); box-shadow: var(--shadow-red); }
+.btn-outline-white { background: transparent; color: white; border: 1.5px solid rgba(255,255,255,0.45); }
+.btn-outline-white:hover { background: rgba(255,255,255,0.1); border-color: white; }
+.btn-outline { background: white; color: var(--navy-700); border: 1.5px solid var(--border-default); }
+.btn-outline:hover { border-color: var(--navy-700); background: var(--navy-50); }
+.btn:active { transform: scale(0.98) !important; }
+.btn-arrow { gap: 0; }
+.btn-arrow-circle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0;
+  background: #fff; color: var(--navy-900);
+  max-width: 0; margin-left: 0; opacity: 0; transform: scale(0.4); overflow: hidden;
+  transition: max-width 0.5s var(--ease-default), margin-left 0.5s var(--ease-default),
+              opacity 0.5s var(--ease-default), transform 0.5s var(--ease-spring);
+}
+.btn-arrow:hover .btn-arrow-circle { max-width: 24px; margin-left: 8px; opacity: 1; transform: scale(1); }
+
+/* ─── Hero de la página ───────────────────────────────────── */
+#hero-foto {
+  position: relative; overflow: hidden; background: var(--navy-950);
+  min-height: 72vh; display: flex; align-items: flex-end; padding-top: 72px;
+}
+.hero-foto-bg {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center 35%; z-index: 0; filter: grayscale(1);
+}
+.hero-foto-overlay {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(105deg, rgba(3,17,48,0.94) 0%, rgba(3,15,51,0.80) 42%, rgba(2,10,26,0.55) 100%);
+}
+.hero-foto-fade {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 180px; z-index: 2; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(2,10,26,0) 0%, rgba(2,10,26,0.85) 100%);
+}
+.hero-foto-inner { position: relative; z-index: 3; padding: 120px 0 72px; max-width: 720px; }
+.hero-foto-title {
+  font: var(--weight-extrabold) clamp(2.75rem, 7vw, 5rem)/0.98 var(--font-display);
+  text-transform: uppercase; letter-spacing: var(--tracking-tight);
+  color: white; margin-bottom: 1.25rem;
+}
+.hero-foto-title em { color: var(--red-600); font-style: normal; }
+.hero-foto-sub { color: rgba(255,255,255,0.72); font-size: var(--text-lg); line-height: 1.7; max-width: 540px; margin-bottom: 2rem; }
+.hero-foto-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.breadcrumb { position: relative; z-index: 3; }
+.breadcrumb a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: var(--text-sm); }
+.breadcrumb a:hover { color: white; }
+.breadcrumb span { color: rgba(255,255,255,0.3); margin: 0 0.5rem; }
+.breadcrumb strong { color: rgba(255,255,255,0.85); font-size: var(--text-sm); font-weight: var(--weight-semibold); }
+
+/* ─── Filtros ─────────────────────────────────────────────── */
+.filters { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 2.5rem; }
+.filter-btn {
+  font-family: var(--font-body); font-size: var(--text-sm); font-weight: var(--weight-semibold);
+  padding: 9px 20px; border-radius: 100px; cursor: pointer;
+  background: white; color: var(--fg-secondary); border: 1.5px solid var(--border-default);
+  transition: var(--transition-base);
+}
+.filter-btn:hover { border-color: var(--navy-700); color: var(--navy-700); }
+.filter-btn[aria-pressed="true"] { background: var(--navy-700); border-color: var(--navy-700); color: white; }
+.filter-count { font-size: var(--text-sm); color: var(--fg-muted); margin-top: 1.25rem; }
+
+/* ─── Galería tipo mosaico ────────────────────────────────── */
+.gallery { columns: 3; column-gap: 1.25rem; margin-top: 2rem; }
+.shot {
+  display: block; width: 100%; padding: 0; border: none; background: var(--neutral-100);
+  break-inside: avoid; margin-bottom: 1.25rem; position: relative; overflow: hidden;
+  border-radius: var(--radius-xl); cursor: zoom-in; line-height: 0;
+  box-shadow: var(--shadow-sm); transition: box-shadow 0.5s var(--ease-default);
+}
+.shot img { display: block; width: 100%; height: auto; transition: transform 0.7s var(--ease-default); }
+.shot:hover { box-shadow: var(--shadow-xl); }
+.shot:hover img { transform: scale(1.045); }
+.shot-veil {
+  position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 1.1rem;
+  background: linear-gradient(to top, rgba(2,10,26,0.82) 0%, rgba(2,10,26,0.15) 45%, rgba(2,10,26,0) 70%);
+  opacity: 0; transition: opacity 0.5s var(--ease-default);
+}
+.shot:hover .shot-veil, .shot:focus-visible .shot-veil { opacity: 1; }
+.shot-tag {
+  font: var(--type-overline); text-transform: uppercase; letter-spacing: var(--tracking-widest);
+  color: var(--red-500); display: block; margin-bottom: 0.3rem; text-align: left;
+}
+.shot-name {
+  font-family: var(--font-heading); font-size: var(--text-base); font-weight: var(--weight-semibold);
+  color: white; line-height: 1.35; text-align: left;
+}
+.shot[hidden] { display: none; }
+
+/* ─── El estudio ──────────────────────────────────────────── */
+#estudio { background: var(--navy-900); }
+#estudio .section-title { color: white; }
+#estudio .section-subtitle { color: rgba(255,255,255,0.7); }
+#estudio .shot { background: var(--navy-800); box-shadow: none; }
+.estudio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 3rem; }
+.estudio-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.75rem; }
+.estudio-chip {
+  font-size: var(--text-sm); font-weight: var(--weight-semibold);
+  color: rgba(255,255,255,0.8); background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14); border-radius: 100px; padding: 7px 16px;
+}
+
+/* ─── Servicios de fotografía ─────────────────────────────── */
+#servicios-foto { background: var(--bg-surface); }
+.foto-serv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 3rem; }
+.foto-serv-card {
+  background: white; border: 1px solid var(--border-default); border-radius: var(--radius-2xl);
+  padding: 2rem; transition: var(--transition-base);
+}
+.foto-serv-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--navy-200); }
+.foto-serv-icon {
+  width: 44px; height: 44px; border-radius: var(--radius-xl); margin-bottom: 1.25rem;
+  background: var(--navy-50); color: var(--navy-700);
+  display: flex; align-items: center; justify-content: center;
+}
+.foto-serv-card h3 { font: var(--type-h3); font-size: var(--text-xl); margin-bottom: 0.6rem; }
+.foto-serv-card p { font-size: var(--text-sm); line-height: 1.7; }
+
+/* ─── CTA ─────────────────────────────────────────────────── */
+#cta { background: var(--navy-900); }
+.cta-inner { text-align: center; max-width: 700px; margin: 0 auto; }
+.cta-headline {
+  font: var(--weight-extrabold) clamp(3rem,7vw,5.5rem)/1 var(--font-display);
+  text-transform: uppercase; letter-spacing: var(--tracking-tight); color: white; margin-bottom: 1.25rem;
+}
+.cta-headline em { color: var(--red-600); font-style: normal; }
+.cta-sub { color: rgba(255,255,255,0.6); font-size: var(--text-lg); margin-bottom: 2.5rem; line-height: 1.7; }
+.cta-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+/* ─── Lightbox ────────────────────────────────────────────── */
+.lightbox {
+  position: fixed; inset: 0; z-index: 300; background: rgba(2,10,26,0.96);
+  backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center;
+  padding: 4.5rem 4.5rem 5.5rem;
+}
+.lightbox[hidden] { display: none; }
+.lb-figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 1rem; max-height: 100%; }
+.lb-img {
+  max-width: 100%; max-height: calc(100vh - 11rem); width: auto; height: auto;
+  border-radius: var(--radius-lg); box-shadow: 0 24px 64px rgba(0,0,0,0.55); object-fit: contain;
+}
+.lb-caption { text-align: center; }
+.lb-caption .shot-tag { text-align: center; }
+.lb-caption p { color: rgba(255,255,255,0.8); font-size: var(--text-sm); }
+.lb-btn {
+  position: absolute; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+  color: white; cursor: pointer; border-radius: 50%; width: 46px; height: 46px;
+  display: flex; align-items: center; justify-content: center; transition: var(--transition-fast);
+}
+.lb-btn:hover { background: var(--red-600); border-color: var(--red-600); }
+.lb-close { top: 1.5rem; right: 1.5rem; }
+.lb-prev { left: 1.5rem; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 1.5rem; top: 50%; transform: translateY(-50%); }
+.lb-counter {
+  position: absolute; bottom: 1.75rem; left: 50%; transform: translateX(-50%);
+  font-family: var(--font-body); font-size: var(--text-sm); color: rgba(255,255,255,0.5);
+  letter-spacing: var(--tracking-wide);
+}
+body.lb-open { overflow: hidden; }
+
+/* ─── Footer (idéntico a index.html) ──────────────────────── */
+footer { background: var(--navy-950); padding: 64px 0 32px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.footer-brand img { height: 30px; margin-bottom: 1rem; }
+.footer-brand p { font-size: var(--text-sm); color: rgba(255,255,255,0.4); line-height: 1.7; max-width: 260px; }
+.footer-col h5 { font-size: var(--text-xs); font-weight: var(--weight-bold); letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 1rem; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+.footer-col ul a { font-size: var(--text-sm); color: rgba(255,255,255,0.55); text-decoration: none; transition: var(--transition-fast); }
+.footer-col ul a:hover { color: var(--red-400); }
+.footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 1.5rem; }
+.footer-bottom p { font-size: var(--text-xs); color: rgba(255,255,255,0.3); }
+.footer-social { display: flex; gap: 0.75rem; }
+.social-link { width: 34px; height: 34px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center; transition: var(--transition-fast); }
+.social-link svg { stroke: rgba(255,255,255,0.4); }
+.social-link:hover { background: var(--red-600); border-color: var(--red-600); }
+.social-link:hover svg { stroke: white; }
+
+/* ─── WhatsApp float ──────────────────────────────────────── */
+.wa-float {
+  position: fixed; bottom: 28px; right: 28px; z-index: 200;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #25D366; box-shadow: 0 4px 16px rgba(37,211,102,0.4);
+  display: flex; align-items: center; justify-content: center;
+  transition: var(--transition-base); text-decoration: none;
+}
+.wa-float:hover { transform: scale(1.1); box-shadow: 0 8px 24px rgba(37,211,102,0.5); }
+
+/* ─── Scroll reveal ───────────────────────────────────────── */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 500ms var(--ease-default), transform 500ms var(--ease-default); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 60ms; }
+.reveal-delay-2 { transition-delay: 120ms; }
+.reveal-delay-3 { transition-delay: 180ms; }
+
+/* ─── Responsive ──────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .gallery { columns: 2; }
+  .foto-serv-grid { grid-template-columns: 1fr; }
+  .estudio-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .section { padding: 64px 0; }
+  .container { padding: 0 1.25rem; }
+  .nav-links { display: none; }
+  .mobile-toggle { display: block; }
+  /* el CTA vive dentro del menú desplegable: aquí estorbaría a la hamburguesa */
+  .nav-actions > .btn { display: none; }
+  .hero-foto-inner { padding: 96px 0 56px; }
+  .hero-foto-actions { flex-direction: column; align-items: flex-start; }
+  .hero-foto-actions .btn { width: 100%; justify-content: center; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .cta-actions { flex-direction: column; align-items: center; }
+  .lightbox { padding: 4.5rem 1rem 4.5rem; }
+  .lb-img { max-height: calc(100vh - 10rem); }
+  .lb-prev { left: 0.5rem; } .lb-next { right: 0.5rem; }
+  .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+}
+@media (max-width: 600px) {
+  .gallery { columns: 1; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+@media (hover: none) {
+  .shot:hover img { transform: none; }
+  .shot-veil { opacity: 1; background: linear-gradient(to top, rgba(2,10,26,0.75) 0%, rgba(2,10,26,0) 55%); }
+  .foto-serv-card:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════ NAV ═══════════════════════ -->
+<nav id="main-nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/imagenes/logo-blanco.webp" alt="Levelix — ir al inicio" id="nav-logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#servicios">Servicios</a></li>
+        <li><a href="index.html#proceso">Proceso</a></li>
+        <li><a href="index.html#portafolio">Portafolio</a></li>
+        <li><a href="fotografia.html" class="active" aria-current="page">Fotografía</a></li>
+        <li><a href="index.html#diferencial">Nosotros</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="https://wa.me/1234567890" target="_blank" class="btn btn-accent btn-sm btn-arrow">Hablar con un asesor<span class="btn-arrow-circle" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span></a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="index.html#servicios">Servicios</a></li>
+      <li><a href="index.html#proceso">Proceso</a></li>
+      <li><a href="index.html#portafolio">Portafolio</a></li>
+      <li><a href="fotografia.html" class="active" aria-current="page">Fotografía</a></li>
+      <li><a href="index.html#diferencial">Nosotros</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+    <a href="https://wa.me/1234567890" target="_blank" class="btn btn-accent btn-md" style="justify-content:center;">Hablar con un asesor</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
+<section id="hero-foto">
+  <img class="hero-foto-bg" src="assets/imagenes/fotografia/hero.jpg" alt="" aria-hidden="true">
+  <div class="hero-foto-overlay"></div>
+  <div class="hero-foto-fade"></div>
+  <div class="container">
+    <div class="hero-foto-inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación" style="margin-bottom:1.5rem;">
+        <a href="index.html">Inicio</a><span>/</span><strong>Fotografía</strong>
+      </nav>
+      <span class="overline overline-white">Portafolio fotográfico</span>
+      <h1 class="hero-foto-title">Imágenes que<br>sostienen una <em>marca.</em></h1>
+      <p class="hero-foto-sub">Bodas, editorial de moda, retrato de estudio y certámenes. Cada sesión se planifica con la misma lógica que una campaña: dirección de arte, luz y encuadre al servicio de lo que la marca necesita comunicar.</p>
+      <div class="hero-foto-actions">
+        <a href="#galeria" class="btn btn-accent btn-lg">Ver la galería</a>
+        <a href="index.html#contacto" class="btn btn-outline-white btn-lg">Cotizar una sesión</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ GALERÍA ═══════════════════════ -->
+<section id="galeria" class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="overline">Trabajos</span>
+      <h2 class="section-title">Una selección del archivo</h2>
+      <p class="section-subtitle">Toca cualquier fotografía para verla en grande. Usa los filtros para recorrer un tipo de sesión en particular.</p>
+
+      <div class="filters" role="group" aria-label="Filtrar fotografías por categoría">
+        <button class="filter-btn" data-filter="todas" aria-pressed="true">Todas</button>
+        <button class="filter-btn" data-filter="bodas" aria-pressed="false">Bodas y parejas</button>
+        <button class="filter-btn" data-filter="editorial" aria-pressed="false">Editorial de moda</button>
+        <button class="filter-btn" data-filter="retrato" aria-pressed="false">Retrato de estudio</button>
+        <button class="filter-btn" data-filter="certamen" aria-pressed="false">Certámenes</button>
+      </div>
+      <p class="filter-count" id="filter-count" role="status">Mostrando las 18 fotografías</p>
+    </div>
+
+    <div class="gallery" id="gallery" data-lightbox-group>
+
+      <button type="button" class="shot" data-cat="bodas" data-tag="Bodas y parejas" data-name="Sesión de pareja en el centro histórico">
+        <img src="assets/imagenes/fotografia/foto-12.jpg" width="1600" height="899" loading="eager" decoding="async" alt="Pareja de recién casados sentada en las escalinatas de un edificio de piedra, riendo.">
+        <span class="shot-veil"><span><span class="shot-tag">Bodas y parejas</span><span class="shot-name">Sesión de pareja en el centro histórico</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="certamen" data-tag="Certámenes" data-name="Miss Excelencia Nacional — retrato oficial">
+        <img src="assets/imagenes/fotografia/foto-02.jpg" width="1066" height="1600" loading="eager" decoding="async" alt="Candidata de certamen con corona y banda de Miss Excelencia Nacional sobre fondo claro.">
+        <span class="shot-veil"><span><span class="shot-tag">Certámenes</span><span class="shot-name">Miss Excelencia Nacional — retrato oficial</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Campaña de verano — sombrero y gafas">
+        <img src="assets/imagenes/fotografia/foto-07.jpg" width="899" height="1600" loading="eager" decoding="async" alt="Modelo con sombrero de ala ancha y gafas de sol sobre fondo naranja intenso.">
+        <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Campaña de verano — sombrero y gafas</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="bodas" data-tag="Bodas y parejas" data-name="Novios en calle empedrada">
+        <img src="assets/imagenes/fotografia/foto-01.jpg" width="899" height="1600" loading="lazy" decoding="async" alt="Novia de cabello rojo y novio de camisa blanca abrazados frente a una fachada de piedra.">
+        <span class="shot-veil"><span><span class="shot-tag">Bodas y parejas</span><span class="shot-name">Novios en calle empedrada</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Serie azul — camisa oversize">
+        <img src="assets/imagenes/fotografia/foto-13.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Modelo de cuerpo entero con camisa celeste oversize sobre fondo azul de estudio.">
+        <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Serie azul — camisa oversize</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="retrato" data-tag="Retrato de estudio" data-name="Clave baja — blazer satinado">
+        <img src="assets/imagenes/fotografia/foto-16.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Modelo sentada en el suelo con blazer azul satinado y gafas, iluminación en clave baja.">
+        <span class="shot-veil"><span><span class="shot-tag">Retrato de estudio</span><span class="shot-name">Clave baja — blazer satinado</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="bodas" data-tag="Bodas y parejas" data-name="Beso bajo el velo">
+        <img src="assets/imagenes/fotografia/foto-10.jpg" width="899" height="1600" loading="lazy" decoding="async" alt="Novios besándose bajo el velo con palmeras y cielo despejado al fondo.">
+        <span class="shot-veil"><span><span class="shot-tag">Bodas y parejas</span><span class="shot-name">Beso bajo el velo</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Serie cálida — retrato frontal">
+        <img src="assets/imagenes/fotografia/foto-05.jpg" width="899" height="1600" loading="lazy" decoding="async" alt="Retrato de modelo con top blanco y mano en el mentón sobre fondo degradado naranja.">
+        <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Serie cálida — retrato frontal</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="certamen" data-tag="Certámenes" data-name="Traje de gala — detalle de pedrería">
+        <img src="assets/imagenes/fotografia/foto-03.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Candidata con corona y traje de gala rojo y dorado con bordados, sobre fondo neutro.">
+        <span class="shot-veil"><span><span class="shot-tag">Certámenes</span><span class="shot-name">Traje de gala — detalle de pedrería</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Serie azul — encuadre horizontal">
+        <img src="assets/imagenes/fotografia/foto-15.jpg" width="1600" height="1066" loading="lazy" decoding="async" alt="Modelo recostada en el suelo con camisa celeste, encuadre horizontal sobre fondo azul.">
+        <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Serie azul — encuadre horizontal</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="retrato" data-tag="Retrato de estudio" data-name="Primer plano con gafas">
+        <img src="assets/imagenes/fotografia/foto-17.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Primer plano de modelo bajando sus gafas de sol, iluminación lateral en clave baja.">
+        <span class="shot-veil"><span><span class="shot-tag">Retrato de estudio</span><span class="shot-name">Primer plano con gafas</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="bodas" data-tag="Bodas y parejas" data-name="Ramo de rosas — primer plano">
+        <img src="assets/imagenes/fotografia/foto-11.jpg" width="899" height="1600" loading="lazy" decoding="async" alt="Novios sonriendo frente a frente con un ramo de rosas blancas y rosadas.">
+        <span class="shot-veil"><span><span class="shot-tag">Bodas y parejas</span><span class="shot-name">Ramo de rosas — primer plano</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Serie cálida — dirección de arte">
+        <img src="assets/imagenes/fotografia/foto-08.jpg" width="899" height="1600" loading="lazy" decoding="async" alt="Modelo con sombrero y gafas sosteniendo una paleta roja sobre fondo naranja.">
+        <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Serie cálida — dirección de arte</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Serie azul — movimiento">
+        <img src="assets/imagenes/fotografia/foto-14.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Modelo con el cabello en movimiento y camisa celeste sobre fondo azul de estudio.">
+        <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Serie azul — movimiento</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="retrato" data-tag="Retrato de estudio" data-name="Retrato en rojo">
+        <img src="assets/imagenes/fotografia/foto-04.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Retrato de estudio de modelo con vestido rojo sobre fondo gris neutro.">
+        <span class="shot-veil"><span><span class="shot-tag">Retrato de estudio</span><span class="shot-name">Retrato en rojo</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="retrato" data-tag="Retrato de estudio" data-name="Clave baja — narrativa">
+        <img src="assets/imagenes/fotografia/foto-18.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Escena en clave baja: una mano acerca un fósforo encendido a la modelo de perfil.">
+        <span class="shot-veil"><span><span class="shot-tag">Retrato de estudio</span><span class="shot-name">Clave baja — narrativa</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Serie cálida — pose de estudio">
+        <img src="assets/imagenes/fotografia/foto-06.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Modelo con top blanco y brazos cruzados sobre fondo degradado naranja y amarillo.">
+        <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Serie cálida — pose de estudio</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Campaña de verano — perfil">
+        <img src="assets/imagenes/fotografia/foto-09.jpg" width="899" height="1600" loading="lazy" decoding="async" alt="Modelo de perfil con sombrero de paja y paleta roja sobre fondo naranja.">
+        <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Campaña de verano — perfil</span></span></span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ EL ESTUDIO ═══════════════════════ -->
+<section id="estudio" class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="overline">El estudio</span>
+      <h2 class="section-title">Set propio, luz propia, control total</h2>
+      <p class="section-subtitle">No dependemos de la luz del día ni de alquilar por horas. Tenemos fondo de croma y fondo neutro, iluminación continua y de flash, y espacio tratado acústicamente para grabar video y audio en la misma sesión.</p>
+      <div class="estudio-chips">
+        <span class="estudio-chip">Croma verde</span>
+        <span class="estudio-chip">Fondo neutro</span>
+        <span class="estudio-chip">Flash y luz continua</span>
+        <span class="estudio-chip">Tratamiento acústico</span>
+      </div>
+    </div>
+
+    <div class="estudio-grid" data-lightbox-group>
+
+      <button type="button" class="shot" data-tag="El estudio" data-name="Set de croma con iluminación montada">
+        <img src="assets/imagenes/fotografia/estudio-01.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Estudio con fondo de croma verde, dos softboxes octogonales, paneles LED y un reflector circular montados alrededor del set.">
+        <span class="shot-veil"><span><span class="shot-tag">El estudio</span><span class="shot-name">Set de croma con iluminación montada</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-tag="El estudio" data-name="Set principal y zona de trabajo">
+        <img src="assets/imagenes/fotografia/estudio-02.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Vista general del estudio: softbox sobre trípode, fondo blanco y verde, paneles acústicos amarillos en las paredes y mesa de trabajo.">
+        <span class="shot-veil"><span><span class="shot-tag">El estudio</span><span class="shot-name">Set principal y zona de trabajo</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-tag="El estudio" data-name="Equipo de iluminación">
+        <img src="assets/imagenes/fotografia/estudio-03.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Equipo de estudio sobre la mesa de trabajo: flashes, modificadores, reflectores y baterías.">
+        <span class="shot-veil"><span><span class="shot-tag">El estudio</span><span class="shot-name">Equipo de iluminación</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-tag="El estudio" data-name="Flashes y accesorios">
+        <img src="assets/imagenes/fotografia/estudio-04.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Primer plano de dos flashes de zapata y una mordaza de sujeción sobre la mesa del estudio.">
+        <span class="shot-veil"><span><span class="shot-tag">El estudio</span><span class="shot-name">Flashes y accesorios</span></span></span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ SERVICIOS DE FOTOGRAFÍA ═══════════════════ -->
+<section id="servicios-foto" class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="overline">Cómo trabajamos</span>
+      <h2 class="section-title">La sesión es solo una parte del trabajo</h2>
+      <p class="section-subtitle">Antes de disparar definimos qué tiene que comunicar cada imagen y dónde va a vivir. Después entregamos el material listo para usarse.</p>
+    </div>
+    <div class="foto-serv-grid">
+      <div class="foto-serv-card reveal reveal-delay-1">
+        <div class="foto-serv-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3>Dirección de arte</h3>
+        <p>Definimos concepto, paleta, vestuario y locación antes de la sesión. Llegamos al set con un plan de tomas, no a improvisar.</p>
+      </div>
+      <div class="foto-serv-card reveal reveal-delay-2">
+        <div class="foto-serv-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        </div>
+        <h3>Producción y sesión</h3>
+        <p>Estudio con fondo controlado o locación en exteriores, según lo que pida el proyecto. Equipo de iluminación propio.</p>
+      </div>
+      <div class="foto-serv-card reveal reveal-delay-3">
+        <div class="foto-serv-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+        </div>
+        <h3>Edición y entrega</h3>
+        <p>Selección, retoque y corrección de color. Entregamos en los formatos que necesitas: redes, impresión, web y anuncios.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CTA ═══════════════════════ -->
+<section id="cta" class="section">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <span class="overline" style="color:var(--red-500);">¿Tienes un proyecto?</span>
+      <h2 class="cta-headline">Cuéntanos qué<br>quieres <em>mostrar.</em></h2>
+      <p class="cta-sub">Boda, campaña, catálogo o retrato corporativo: cuéntanos el objetivo y armamos la sesión alrededor de eso.</p>
+      <div class="cta-actions">
+        <a href="index.html#contacto" class="btn btn-accent btn-lg">Cotizar una sesión</a>
+        <a href="https://wa.me/1234567890" target="_blank" class="btn btn-outline-white btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.99.584 3.842 1.591 5.397L2 22l4.783-1.543C8.234 21.432 10.072 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+          Hablar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/imagenes/logo-blanco.webp" alt="Levelix">
+        <p>Agencia publicitaria creativa enfocada en estrategia, diseño, contenido y crecimiento de marcas. Convertimos ideas en comunicación que vende.</p>
+        <div class="footer-social" style="margin-top:1.5rem;">
+          <a href="#" class="social-link" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-link" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="index.html#proceso">Proceso</a></li>
+          <li><a href="index.html#portafolio">Portafolio</a></li>
+          <li><a href="fotografia.html">Fotografía</a></li>
+          <li><a href="index.html#diferencial">Nosotros</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="index.html#servicios">Estrategia de marca</a></li>
+          <li><a href="index.html#servicios">Gestión de redes</a></li>
+          <li><a href="index.html#servicios">Diseño publicitario</a></li>
+          <li><a href="index.html#servicios">Campañas digitales</a></li>
+          <li><a href="index.html#servicios">Producción de contenido</a></li>
+          <li><a href="fotografia.html">Fotografía</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="mailto:hola@levelix.com">hola@levelix.com</a></li>
+          <li><a href="https://wa.me/1234567890">+1 (234) 567-890</a></li>
+          <li><a href="#">@levelix.agency</a></li>
+        </ul>
+        <div style="margin-top:1.5rem;">
+          <a href="index.html#contacto" class="btn btn-accent btn-sm" style="width:100%;justify-content:center;">Solicitar asesoría</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Levelix. Todos los derechos reservados.</p>
+      <p style="color:rgba(255,255,255,0.2);">Creatividad · Estrategia · Resultados</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/1234567890" target="_blank" class="wa-float" aria-label="Contactar por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.99.584 3.842 1.591 5.397L2 22l4.783-1.543C8.234 21.432 10.072 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+  </svg>
+</a>
+
+<!-- ═══════════════════════ LIGHTBOX ═══════════════════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotografías" hidden>
+  <button class="lb-btn lb-close" id="lb-close" aria-label="Cerrar visor">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="Fotografía anterior">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+  </button>
+  <button class="lb-btn lb-next" id="lb-next" aria-label="Fotografía siguiente">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+  </button>
+  <figure class="lb-figure">
+    <img class="lb-img" id="lb-img" src="" alt="">
+    <figcaption class="lb-caption">
+      <span class="shot-tag" id="lb-tag"></span>
+      <p id="lb-name"></p>
+    </figcaption>
+  </figure>
+  <div class="lb-counter" id="lb-counter"></div>
+</div>
+
+<script>
+  // ─── Nav: fondo blanco + logo navy al hacer scroll ───────────
+  const nav = document.getElementById('main-nav');
+  const logoImg = document.getElementById('nav-logo-img');
+  const LOGO_BLANCO = 'assets/imagenes/logo-blanco.webp';
+  const LOGO_NAVY   = 'assets/imagenes/logo-navy.webp';
+  new Image().src = LOGO_NAVY; // precarga para que el cambio no parpadee
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 40) {
+      nav.classList.add('scrolled');
+      logoImg.src = LOGO_NAVY;
+    } else {
+      nav.classList.remove('scrolled');
+      logoImg.src = LOGO_BLANCO;
+    }
+  });
+
+  // ─── Menú móvil ──────────────────────────────────────────────
+  const toggle = document.getElementById('mobile-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  toggle.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Abrir menú');
+  }));
+
+  // ─── Scroll reveal ───────────────────────────────────────────
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ─── Filtros de la galería ───────────────────────────────────
+  const shots = Array.from(document.querySelectorAll('#gallery .shot')); // solo la galería es filtrable
+  const allShots = Array.from(document.querySelectorAll('.shot'));       // galería + estudio
+  const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+  const countEl = document.getElementById('filter-count');
+
+  function applyFilter(cat) {
+    let visibles = 0;
+    shots.forEach(s => {
+      const match = (cat === 'todas' || s.dataset.cat === cat);
+      s.hidden = !match;
+      if (match) visibles++;
+    });
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === cat)));
+    countEl.textContent = visibles === 1
+      ? 'Mostrando 1 fotografía'
+      : 'Mostrando ' + visibles + ' fotografías';
+  }
+  filterBtns.forEach(b => b.addEventListener('click', () => applyFilter(b.dataset.filter)));
+
+  // ─── Lightbox ────────────────────────────────────────────────
+  const lb        = document.getElementById('lightbox');
+  const lbImg     = document.getElementById('lb-img');
+  const lbTag     = document.getElementById('lb-tag');
+  const lbName    = document.getElementById('lb-name');
+  const lbCounter = document.getElementById('lb-counter');
+  const btnClose  = document.getElementById('lb-close');
+  const btnPrev   = document.getElementById('lb-prev');
+  const btnNext   = document.getElementById('lb-next');
+
+  let visibleShots = [];   // fotos del grupo abierto que pasan el filtro activo
+  let current = 0;
+  let lastFocused = null;
+
+  function render() {
+    const shot = visibleShots[current];
+    const img  = shot.querySelector('img');
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lbTag.textContent  = shot.dataset.tag;
+    lbName.textContent = shot.dataset.name;
+    lbCounter.textContent = (current + 1) + ' / ' + visibleShots.length;
+    const solaUna = visibleShots.length < 2;
+    btnPrev.hidden = solaUna;
+    btnNext.hidden = solaUna;
+  }
+
+  function openLightbox(shot) {
+    // se navega dentro del grupo al que pertenece la foto (galería o estudio)
+    const grupo = shot.closest('[data-lightbox-group]');
+    visibleShots = Array.from(grupo.querySelectorAll('.shot')).filter(s => !s.hidden);
+    current = visibleShots.indexOf(shot);
+    if (current < 0) return;
+    lastFocused = shot;
+    render();
+    lb.hidden = false;
+    document.body.classList.add('lb-open');
+    btnClose.focus();
+  }
+
+  function closeLightbox() {
+    lb.hidden = true;
+    document.body.classList.remove('lb-open');
+    if (lastFocused) lastFocused.focus();
+  }
+
+  function step(delta) {
+    current = (current + delta + visibleShots.length) % visibleShots.length;
+    render();
+  }
+
+  allShots.forEach(s => s.addEventListener('click', () => openLightbox(s)));
+  btnClose.addEventListener('click', closeLightbox);
+  btnPrev.addEventListener('click', () => step(-1));
+  btnNext.addEventListener('click', () => step(1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+
+  document.addEventListener('keydown', (e) => {
+    if (lb.hidden) return;
+    if (e.key === 'Escape')     { closeLightbox(); }
+    if (e.key === 'ArrowLeft')  { step(-1); }
+    if (e.key === 'ArrowRight') { step(1); }
+    // el foco no se escapa del visor mientras está abierto
+    if (e.key === 'Tab') {
+      const focusables = [btnClose, btnPrev, btnNext].filter(b => !b.hidden);
+      const i = focusables.indexOf(document.activeElement);
+      e.preventDefault();
+      const next = e.shiftKey ? i - 1 : i + 1;
+      focusables[(next + focusables.length) % focusables.length].focus();
+    }
+  });
+
+  // Swipe en móvil
+  let touchX = null;
+  lb.addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', (e) => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    if (Math.abs(dx) > 50) step(dx > 0 ? -1 : 1);
+    touchX = null;
+  }, { passive: true });
+</script>
+
+</body>
+</html>
