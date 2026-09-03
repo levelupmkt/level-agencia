@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fotografía — Levelix</title>
-  <meta name="description" content="Portafolio fotográfico de Levelix: bodas, editorial de moda, retrato de estudio y certámenes. Imagen que construye marca.">
+  <meta name="description" content="Portafolio fotográfico de Levelix: bodas, embarazo, editorial de moda, retrato de estudio y certámenes. Imagen que construye marca.">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#062261">
 
@@ -14,7 +14,7 @@
   <!-- Open Graph / compartir en redes -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Fotografía — Levelix">
-  <meta property="og:description" content="Bodas, editorial de moda, retrato de estudio y certámenes. Imagen que construye marca.">
+  <meta property="og:description" content="Bodas, embarazo, editorial de moda, retrato de estudio y certámenes. Imagen que construye marca.">
   <meta property="og:image" content="assets/imagenes/fotografia/hero.jpg">
   <meta property="og:locale" content="es_ES">
   <meta name="twitter:card" content="summary_large_image">
@@ -473,7 +473,7 @@ footer { background: var(--navy-950); padding: 64px 0 32px; }
       </nav>
       <span class="overline overline-white">Portafolio fotográfico</span>
       <h1 class="hero-foto-title">Imágenes que<br>sostienen una <em>marca.</em></h1>
-      <p class="hero-foto-sub">Bodas, editorial de moda, retrato de estudio y certámenes. Cada sesión se planifica con la misma lógica que una campaña: dirección de arte, luz y encuadre al servicio de lo que la marca necesita comunicar.</p>
+      <p class="hero-foto-sub">Bodas, embarazo, editorial de moda, retrato de estudio y certámenes. Cada sesión se planifica con la misma lógica que una campaña: dirección de arte, luz y encuadre al servicio de lo que la marca necesita comunicar.</p>
       <div class="hero-foto-actions">
         <a href="#galeria" class="btn btn-accent btn-lg">Ver la galería</a>
         <a href="index.html#contacto" class="btn btn-outline-white btn-lg">Cotizar una sesión</a>
@@ -493,11 +493,12 @@ footer { background: var(--navy-950); padding: 64px 0 32px; }
       <div class="filters" role="group" aria-label="Filtrar fotografías por categoría">
         <button class="filter-btn" data-filter="todas" aria-pressed="true">Todas</button>
         <button class="filter-btn" data-filter="bodas" aria-pressed="false">Bodas y parejas</button>
+        <button class="filter-btn" data-filter="embarazo" aria-pressed="false">Embarazo</button>
         <button class="filter-btn" data-filter="editorial" aria-pressed="false">Editorial de moda</button>
         <button class="filter-btn" data-filter="retrato" aria-pressed="false">Retrato de estudio</button>
         <button class="filter-btn" data-filter="certamen" aria-pressed="false">Certámenes</button>
       </div>
-      <p class="filter-count" id="filter-count" role="status">Mostrando las 18 fotografías</p>
+      <p class="filter-count" id="filter-count" role="status">Mostrando 22 fotografías</p>
     </div>
 
     <div class="gallery" id="gallery" data-lightbox-group>
@@ -510,6 +511,11 @@ footer { background: var(--navy-950); padding: 64px 0 32px; }
       <button type="button" class="shot" data-cat="certamen" data-tag="Certámenes" data-name="Miss Excelencia Nacional — retrato oficial">
         <img src="assets/imagenes/fotografia/foto-02.jpg" width="1066" height="1600" loading="eager" decoding="async" alt="Candidata de certamen con corona y banda de Miss Excelencia Nacional sobre fondo claro.">
         <span class="shot-veil"><span><span class="shot-tag">Certámenes</span><span class="shot-name">Miss Excelencia Nacional — retrato oficial</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="embarazo" data-tag="Embarazo" data-name="Retrato de maternidad en rosa">
+        <img src="assets/imagenes/fotografia/embarazo-01.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Mujer embarazada con vestido rosa palo y la mano sobre el vientre, sobre fondo texturizado oscuro.">
+        <span class="shot-veil"><span><span class="shot-tag">Embarazo</span><span class="shot-name">Retrato de maternidad en rosa</span></span></span>
       </button>
 
       <button type="button" class="shot" data-cat="editorial" data-tag="Editorial de moda" data-name="Campaña de verano — sombrero y gafas">
@@ -527,6 +533,11 @@ footer { background: var(--navy-950); padding: 64px 0 32px; }
         <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Serie azul — camisa oversize</span></span></span>
       </button>
 
+      <button type="button" class="shot" data-cat="embarazo" data-tag="Embarazo" data-name="La espera en familia">
+        <img src="assets/imagenes/fotografia/embarazo-03.jpg" width="1440" height="1600" loading="lazy" decoding="async" alt="Mujer embarazada de rodillas sobre fondo blanco mientras una niña la abraza por la espalda.">
+        <span class="shot-veil"><span><span class="shot-tag">Embarazo</span><span class="shot-name">La espera en familia</span></span></span>
+      </button>
+
       <button type="button" class="shot" data-cat="retrato" data-tag="Retrato de estudio" data-name="Clave baja — blazer satinado">
         <img src="assets/imagenes/fotografia/foto-16.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Modelo sentada en el suelo con blazer azul satinado y gafas, iluminación en clave baja.">
         <span class="shot-veil"><span><span class="shot-tag">Retrato de estudio</span><span class="shot-name">Clave baja — blazer satinado</span></span></span>
@@ -542,6 +553,11 @@ footer { background: var(--navy-950); padding: 64px 0 32px; }
         <span class="shot-veil"><span><span class="shot-tag">Editorial de moda</span><span class="shot-name">Serie cálida — retrato frontal</span></span></span>
       </button>
 
+      <button type="button" class="shot" data-cat="embarazo" data-tag="Embarazo" data-name="Plano abierto de maternidad">
+        <img src="assets/imagenes/fotografia/embarazo-04.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Mujer embarazada de pie con vestido rosa, plano entero sobre fondo texturizado gris.">
+        <span class="shot-veil"><span><span class="shot-tag">Embarazo</span><span class="shot-name">Plano abierto de maternidad</span></span></span>
+      </button>
+
       <button type="button" class="shot" data-cat="certamen" data-tag="Certámenes" data-name="Traje de gala — detalle de pedrería">
         <img src="assets/imagenes/fotografia/foto-03.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Candidata con corona y traje de gala rojo y dorado con bordados, sobre fondo neutro.">
         <span class="shot-veil"><span><span class="shot-tag">Certámenes</span><span class="shot-name">Traje de gala — detalle de pedrería</span></span></span>
@@ -555,6 +571,11 @@ footer { background: var(--navy-950); padding: 64px 0 32px; }
       <button type="button" class="shot" data-cat="retrato" data-tag="Retrato de estudio" data-name="Primer plano con gafas">
         <img src="assets/imagenes/fotografia/foto-17.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Primer plano de modelo bajando sus gafas de sol, iluminación lateral en clave baja.">
         <span class="shot-veil"><span><span class="shot-tag">Retrato de estudio</span><span class="shot-name">Primer plano con gafas</span></span></span>
+      </button>
+
+      <button type="button" class="shot" data-cat="embarazo" data-tag="Embarazo" data-name="Luz lateral — perfil">
+        <img src="assets/imagenes/fotografia/embarazo-02.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Perfil de mujer embarazada con los ojos cerrados y las manos sobre el vientre, con luz lateral suave.">
+        <span class="shot-veil"><span><span class="shot-tag">Embarazo</span><span class="shot-name">Luz lateral — perfil</span></span></span>
       </button>
 
       <button type="button" class="shot" data-cat="bodas" data-tag="Bodas y parejas" data-name="Ramo de rosas — primer plano">
